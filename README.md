@@ -27,7 +27,7 @@ feature/capas
 │
 └── main.py                  ← Punto de entrada de la aplicación
 
-```
+
 
 Flujo de comunicación entre capas
 
@@ -39,7 +39,7 @@ Repository (almacenamiento en memoria)
    ↓  trabaja con
 Models (objetos de datos)
 
-
+```
 
 Cómo ejecutar
 
