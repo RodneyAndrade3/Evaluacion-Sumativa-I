@@ -27,7 +27,7 @@ feature/capas
 │
 └── main.py                  ← Punto de entrada de la aplicación
 
-
+```
 
 Flujo de comunicación entre capas
 
