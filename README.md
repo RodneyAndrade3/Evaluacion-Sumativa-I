@@ -35,7 +35,7 @@ feature/ddd
 └── main.py                             ← Punto de entrada
 
 
-```
+
 
 Ventajas frente a las otras arquitecturas
 
@@ -47,6 +47,8 @@ Ventajas frente a las otras arquitecturas
 | Ubiquitous Language             |    No     |  Parcial  |  Sí |
 | Aggregate protege invariantes   |    No     |    No     |  Sí |
 | Fácil de escalar/cambiar BD     |    No     |  Parcial  |  Solo cambia el repositorio |
+
+```
 
 Cómo ejecutar
 
